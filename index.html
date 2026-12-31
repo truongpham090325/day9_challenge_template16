@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T16 · Safe-Zone OOH Studio — Demo Template 16 trên Vita Dream</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand-lockup">
+        <span class="brand-badge">T16</span>
+        <div class="brand-meta">
+          <strong>Safe-Zone OOH Studio</strong>
+          <span>Vita Dream Template · v1 Verified</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#studio">Demo Tương Tác</a>
+        <a href="#architecture">Kiến Trúc 4 Bước</a>
+        <a href="#roi">Bài Toán ROI $1,000+</a>
+      </nav>
+      <div class="topbar-actions">
+        <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://dream.vita.day/brands/844fdf64-8c4a-4644-a868-35cfcb0a5540/workflows/83827d3b-e338-4386-9d34-d9c67e5c2f6e?run=9e104424-ff04-4f75-ae96-116fd0f7066f">
+          Kết Quả Chạy Thật ↗
+        </a>
+        <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://dream.vita.day/brands/844fdf64-8c4a-4644-a868-35cfcb0a5540/workflows/83827d3b-e338-4386-9d34-d9c67e5c2f6e">
+          Mở Workflow Vita Dream ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="container hero-inner">
+        <div class="eyebrow">
+          <span class="dot-live"></span>
+          ĐỀ 16 · TRUNG TÂM THƯƠNG MẠI · MUA BÁN XE · BẤT ĐỘNG SẢN · GỌI XE CÔNG NGHỆ
+        </div>
+        <h1>
+          1 Thiết Kế Gốc. <span class="text-gold">Mọi Cỡ Màn Hình.</span><br />
+          0 Mất Logo. 0 Mất Chữ.
+        </h1>
+        <p class="hero-lead">
+          Demo trực tiếp kiến trúc <strong>Hybrid AI + Deterministic Safe-Zone Engine</strong> từ Template 16 trên Vita Dream:
+          chuyển đổi một thiết kế duy nhất sang trọn bộ màn hình LED, standee, cột dọc, billboard và cỡ pixel tùy chỉnh —
+          <strong>chạy lại cho 3+ brand × 3+ brief mà không cần sửa bất kỳ node nào bên trong.</strong>
+        </p>
+        <div class="hero-cta-row">
+          <a href="#studio" class="btn btn-primary btn-lg">Trải Nghiệm Demo Trực Tiếp ↓</a>
+          <a target="_blank" rel="noopener" href="https://dream.vita.day/brands/844fdf64-8c4a-4644-a868-35cfcb0a5540/workflows/83827d3b-e338-4386-9d34-d9c67e5c2f6e" class="btn btn-outline btn-lg">
+            Kiểm Tra Workflow v1 Trên Vita Dream ↗
+          </a>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <span class="kpi-val">5 Archetypes</span>
+            <span class="kpi-lbl">Tự tái bố cục từ 8:1 siêu ngang đến 1:3 siêu dọc</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">100% Verbatim</span>
+            <span class="kpi-lbl">Khóa nguyên văn dấu tiếng Việt &amp; Logo nguyên bản</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">1.705 Credits</span>
+            <span class="kpi-lbl">Đã verify chạy thật 6/6 cỡ PASS QA trên Vita Dream</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val text-emerald">ROI 8x – 17x</span>
+            <span class="kpi-lbl">Tiết kiệm $7.850–$16.850/năm · Hoàn vốn sau 3–4 chiến dịch</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: INTERACTIVE MULTI-FORMAT STUDIO -->
+    <section id="studio" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">LIVE INTERACTIVE SIMULATOR · ĐÚNG THUẬT TOÁN TEMPLATE 16</span>
+            <h2>Chạy Thử 4 Brand × 3 Briefs Ngay Trên Trình Duyệt</h2>
+            <p class="section-sub">
+              Chọn bất kỳ thương hiệu &amp; chiến dịch nào bên dưới — hoặc tải ảnh Key Visual &amp; Logo của riêng bạn — để xem toàn bộ cỡ màn hình tự động tái bố cục chuẩn Safe-Zone, kiểm định QA theo thời gian thực và tải file PNG đúng từng pixel.
+            </p>
+          </div>
+        </div>
+
+        <!-- Brand & 3x3 Brief Quick Switcher -->
+        <div class="preset-bar">
+          <div class="brand-tabs" id="brandTabs" role="tablist"></div>
+          <div class="brief-pills" id="briefPills"></div>
+        </div>
+
+        <div class="studio-grid">
+          <!-- Left Control Column (mirrors Step 1 Hỏi) -->
+          <aside class="control-panel">
+            <div class="panel-header">
+              <div>
+                <span class="step-pill">BƯỚC 1 · HỎI</span>
+                <h3>Đầu Vào Chiến Dịch</h3>
+              </div>
+              <button type="button" id="btnAutoPalette" class="btn btn-ghost btn-xs" title="Tự trích xuất màu chủ đạo & màu nhấn từ ảnh Key Visual">
+                ✦ Tự trích màu
+              </button>
+            </div>
+
+            <!-- Custom Asset Uploads -->
+            <div class="upload-row">
+              <label class="upload-box" id="heroUploadLabel">
+                <input type="file" id="inputHeroFile" accept="image/png,image/jpeg,image/webp" hidden />
+                <img id="thumbHero" class="upload-thumb" alt="Master Key Visual" />
+                <div class="upload-text">
+                  <strong>Ảnh thiết kế gốc / KV</strong>
+                  <span>Nhấn để tải ảnh riêng</span>
+                </div>
+              </label>
+              <label class="upload-box" id="logoUploadLabel">
+                <input type="file" id="inputLogoFile" accept="image/png,image/jpeg,image/webp,image/svg+xml" hidden />
+                <img id="thumbLogo" class="upload-thumb logo-thumb" alt="Brand Logo" />
+                <div class="upload-text">
+                  <strong>Logo thương hiệu</strong>
+                  <span>PNG nền trong tốt nhất</span>
+                </div>
+              </label>
+            </div>
+
+            <!-- Copy Inputs -->
+            <div class="field-group">
+              <label for="inBrandName">Tên thương hiệu</label>
+              <input id="inBrandName" type="text" placeholder="VD: VinFast, Vinhomes, Xanh SM..." />
+            </div>
+
+            <div class="field-group">
+              <label for="inHeadline">Tiêu đề chính — Headline <span class="req">Khóa 100%</span></label>
+              <textarea id="inHeadline" rows="2"></textarea>
+            </div>
+
+            <div class="field-group">
+              <label for="inSubhead">Thông điệp phụ / Ưu đãi nổi bật</label>
+              <textarea id="inSubhead" rows="2"></textarea>
+            </div>
+
+            <div class="field-row-2">
+              <div class="field-group">
+                <label for="inCta">Nút kêu gọi (CTA)</label>
+                <input id="inCta" type="text" />
+              </div>
+              <div class="field-group">
+                <label for="inTheme">Phong cách nền</label>
+                <select id="inTheme">
+                  <option value="dark">Nền tối (Dark LED)</option>
+                  <option value="light">Nền sáng (Clean Light)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="inFooter">Hotline / Website / Điều kiện</label>
+              <input id="inFooter" type="text" />
+            </div>
+
+            <!-- Colors & Focal Point -->
+            <div class="field-row-2">
+              <div class="field-group">
+                <label for="inPrimary">Màu chủ đạo</label>
+                <div class="color-input-wrap">
+                  <input id="inPrimary" type="color" value="#0A192F" />
+                  <span id="lblPrimary" class="mono">#0A192F</span>
+                </div>
+              </div>
+              <div class="field-group">
+                <label for="inAccent">Màu nhấn CTA</label>
+                <div class="color-input-wrap">
+                  <input id="inAccent" type="color" value="#E63946" />
+                  <span id="lblAccent" class="mono">#E63946</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="focal-box">
+              <div class="focal-head">
+                <span>Tâm chủ thể (AI Vision Focal Lock)</span>
+                <span class="mono" id="lblFocal">X: 65% · Y: 50%</span>
+              </div>
+              <div class="field-row-2">
+                <label class="range-lbl">Ngang (X)
+                  <input id="inFocalX" type="range" min="10" max="90" value="65" />
+                </label>
+                <label class="range-lbl">Dọc (Y)
+                  <input id="inFocalY" type="range" min="10" max="90" value="50" />
+                </label>
+              </div>
+            </div>
+
+            <!-- Safe-Zone Blueprint Toggle -->
+            <label class="toggle-card">
+              <div>
+                <strong>Bật lớp kiểm định Safe-Zone &amp; BBox</strong>
+                <span>Hiển thị khung an toàn viền LED &amp; kiểm tra 0 chồng lấn</span>
+              </div>
+              <input id="chkOverlay" type="checkbox" />
+              <span class="switch"></span>
+            </label>
+
+            <!-- Formats Selection -->
+            <div class="formats-section">
+              <div class="formats-head">
+                <label>Bộ kích thước OOH &amp; Màn hình</label>
+                <span id="lblSelectedCount" class="mono">6 cỡ đang chọn</span>
+              </div>
+              <div class="size-checklist" id="sizeChecklist"></div>
+
+              <div class="custom-size-adder">
+                <label>Thêm cỡ pixel tùy chỉnh bất kỳ</label>
+                <div class="custom-inputs">
+                  <input id="inCustomW" type="number" min="200" max="4096" placeholder="Rộng (px)" value="3840" />
+                  <span class="x-sep">×</span>
+                  <input id="inCustomH" type="number" min="60" max="4096" placeholder="Cao (px)" value="960" />
+                  <input id="inCustomName" type="text" placeholder="Tên vị trí (VD: LED Cổng)" value="LED Cổng Chính" />
+                  <button type="button" id="btnAddCustom" class="btn btn-outline btn-xs">+ Thêm</button>
+                </div>
+                <div class="quick-custom-chips">
+                  <button type="button" class="chip" data-w="1200" data-h="628" data-n="Facebook Link Ad">+ 1200×628 FB Ad</button>
+                  <button type="button" class="chip" data-w="728" data-h="90" data-n="Web Leaderboard">+ 728×90 Leaderboard</button>
+                  <button type="button" class="chip" data-w="3840" data-h="960" data-n="LED Cổng Chính">+ 3840×960 LED 4:1</button>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Right Studio Output Gallery -->
+          <div class="output-stage">
+            <div class="stage-toolbar">
+              <div class="qa-pill" id="qaSummaryPill">
+                <span class="qa-dot"></span>
+                <span id="qaSummaryText">PASS 6/6 CỠ · 0 MẤT LOGO · 0 MẤT CHỮ</span>
+              </div>
+              <div class="stage-actions">
+                <button type="button" id="btnSimulatePipeline" class="btn btn-outline btn-sm">
+                  ▶ Mô phỏng luồng 4 bước
+                </button>
+                <button type="button" id="btnDownloadSheet" class="btn btn-primary btn-sm">
+                  ↓ Tải Contact Sheet PNG
+                </button>
+              </div>
+            </div>
+
+            <!-- Pipeline Simulator Drawer (animated when clicked) -->
+            <div id="pipelineDrawer" class="pipeline-drawer hidden">
+              <div class="pipe-step" data-step="1">
+                <span class="pipe-num">01</span>
+                <div>
+                  <strong>Hỏi · Khóa dữ liệu gốc</strong>
+                  <span class="pipe-status">Đang chờ...</span>
+                </div>
+              </div>
+              <div class="pipe-step" data-step="2">
+                <span class="pipe-num">02</span>
+                <div>
+                  <strong>Viết · AI Vision Safe-Zone JSON</strong>
+                  <span class="pipe-status">Đang chờ...</span>
+                </div>
+              </div>
+              <div class="pipe-step" data-step="3">
+                <span class="pipe-num">03</span>
+                <div>
+                  <strong>Hình ảnh · Tách sạch Master Plate</strong>
+                  <span class="pipe-status">Đang chờ...</span>
+                </div>
+              </div>
+              <div class="pipe-step" data-step="4">
+                <span class="pipe-num">04</span>
+                <div>
+                  <strong>Agent · Dàn trang &amp; QA 100%</strong>
+                  <span class="pipe-status">Đang chờ...</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Canvas Gallery -->
+            <div id="previewGrid" class="preview-grid"></div>
+
+            <!-- Live Automated QA Audit Table -->
+            <div class="qa-table-card">
+              <div class="qa-table-head">
+                <div>
+                  <h3>Bảng Kiểm Định QA Tự Động (Đầu Ra Bước 4 Agent)</h3>
+                  <span>Đo thực tế từng pixel kích thước, vùng an toàn viền LED, 0 chồng lấn bbox &amp; tương phản WCAG</span>
+                </div>
+                <span class="mono badge-soft" id="qaThemeBadge">DARK · #0A192F / #E63946</span>
+              </div>
+              <div class="table-wrap">
+                <table class="qa-table">
+                  <thead>
+                    <tr>
+                      <th>STT</th>
+                      <th>Vị trí / Màn hình</th>
+                      <th>Kích thước (px)</th>
+                      <th>Tỷ lệ</th>
+                      <th>Archetype</th>
+                      <th>Safe-Zone</th>
+                      <th>Logo &amp; Chữ</th>
+                      <th>Trạng thái</th>
+                    </tr>
+                  </thead>
+                  <tbody id="qaTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: VITA DREAM 4-STEP ARCHITECTURE -->
+    <section id="architecture" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">KIẾN TRÚC THỰC TẾ TRÊN VITA DREAM · PHIÊN BẢN v1</span>
+            <h2>Tại Sao Kiến Trúc Hybrid 4 Bước Này Vượt Trội AI Resize Thông Thường?</h2>
+            <p class="section-sub">
+              AI thuần dễ làm méo logo và sai dấu tiếng Việt. Code thuần dễ cắt mất chủ thể khi đổi tỷ lệ cực đoan. Template 16 kết hợp điểm mạnh nhất của cả hai trên Vita Dream.
+            </p>
+          </div>
+        </div>
+
+        <div class="arch-flow">
+          <article class="arch-node">
+            <div class="arch-top">
+              <span class="node-type node-ask">Hỏi · ask-1</span>
+              <span class="mono">12 trường</span>
+            </div>
+            <h3>1. Nhập thiết kế gốc &amp; cỡ màn hình</h3>
+            <p>Hoàn toàn trung lập thương hiệu: hỗ trợ cả poster đã có chữ lẫn ảnh sạch, chọn 7 cỡ chuẩn OOH + thêm không giới hạn cỡ pixel tùy chỉnh.</p>
+            <ul class="arch-list">
+              <li>Không hardcode brand/logo</li>
+              <li>Chạy lại 3×3 brief không sửa node</li>
+            </ul>
+          </article>
+
+          <div class="arch-arrow">→</div>
+
+          <article class="arch-node">
+            <div class="arch-top">
+              <span class="node-type node-text">Viết · text-1</span>
+              <span class="mono">Claude Sonnet 5.5 · 29 cr</span>
+            </div>
+            <h3>2. Phân tích thiết kế &amp; bản đồ Safe-Zone</h3>
+            <p>Vision LLM đọc ảnh gốc &amp; logo, xuất JSON có cấu trúc gồm tọa độ chủ thể <code>focal_x, focal_y</code>, bảng màu HEX và chỉ dẫn tách nền.</p>
+            <ul class="arch-list">
+              <li>Tự trích màu nếu bỏ trống HEX</li>
+              <li>Bảo vệ chủ thể khỏi bị cắt</li>
+            </ul>
+          </article>
+
+          <div class="arch-arrow">→</div>
+
+          <article class="arch-node">
+            <div class="arch-top">
+              <span class="node-type node-img">Hình ảnh · image-1</span>
+              <span class="mono">GPT Image 2.5 · 545 cr</span>
+            </div>
+            <h3>3. Tách sạch chữ &amp; logo tạo Master Plate</h3>
+            <p>Chạy ở chế độ <code>Theo ảnh gốc</code> để xóa sạch 100% chữ/số/nút cũ và phục dựng nền liền mạch mà giữ nguyên 100% chủ thể &amp; ánh sáng.</p>
+            <ul class="arch-list">
+              <li>Xử lý được poster đã dàn sẵn</li>
+              <li>0% bóng chữ cũ chồng lên</li>
+            </ul>
+          </article>
+
+          <div class="arch-arrow">→</div>
+
+          <article class="arch-node arch-node-highlight">
+            <div class="arch-top">
+              <span class="node-type node-agent">Agent · agent-1</span>
+              <span class="mono">Claude Sonnet 5.5 · 1.131 cr</span>
+            </div>
+            <h3>4. Dàn trang mọi cỡ chuẩn Safe-Zone &amp; QA</h3>
+            <p>Chạy Python Engine tái bố cục theo 5 archetype, ghép trực tiếp file logo gốc + font <code>BeVietnamPro</code> chuẩn dấu, tự đo overlap &amp; xuất Contact Sheet.</p>
+            <ul class="arch-list">
+              <li>0 mất logo · 0 sai dấu tiếng Việt</li>
+              <li>Tự kiểm định QA &amp; bàn giao thư viện</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Live Verified Run Proof Card -->
+        <div class="proof-banner">
+          <div class="proof-info">
+            <span class="badge-emerald">✓ ĐÃ CHẠY VERIFY THỰC TẾ TRÊN VITA DREAM</span>
+            <h3>Kết Quả Chạy Thật: Vinhomes · Phân Khu The Opus (1.705 Credits)</h3>
+            <p>
+              Từ 1 poster bảng giá nhiều khung chữ phức tạp (<code>De1-Vinhomes-1-Mo-ban-dot-1.webp</code>), bỏ trống hoàn toàn màu HEX — workflow tự trích bảng màu Navy <code>#0F2744</code> &amp; Gold <code>#C8963E</code>, tách sạch 100% chữ cũ thành ảnh nền cụm tháp ban đêm, và xuất trọn bộ <strong>6/6 cỡ PASS QA</strong> (<code>1920×1080</code>, <code>1080×1920</code>, <code>2700×600</code>, <code>1080×1080</code>, <code>600×1800</code>, <code>1200×628</code>) cùng Contact Sheet <code>2600×2350</code>.
+            </p>
+            <div class="proof-links">
+              <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://dream.vita.day/brands/844fdf64-8c4a-4644-a868-35cfcb0a5540/workflows/83827d3b-e338-4386-9d34-d9c67e5c2f6e?run=9e104424-ff04-4f75-ae96-116fd0f7066f">
+                Mở Bản Chạy Thật Trên Vita Dream ↗
+              </a>
+              <a class="btn btn-outline btn-sm" target="_blank" rel="noopener" href="https://dream.vita.day/brands/844fdf64-8c4a-4644-a868-35cfcb0a5540/workflows/83827d3b-e338-4386-9d34-d9c67e5c2f6e">
+                Xem Sơ Đồ 4 Node v1 ↗
+              </a>
+            </div>
+          </div>
+          <div class="proof-json">
+            <div class="code-title">Step 2 JSON Output (Thực Tế Từ Vita Dream)</div>
+            <pre><code>{
+  "focal_x": 0.6,
+  "focal_y": 0.3,
+  "primary_color": "#0F2744",
+  "accent_color": "#C8963E",
+  "theme_mode": "dark",
+  "qa_result": "6/6 PASS · 0 overlaps",
+  "credits_used": 1705,
+  "deliverables": [
+    "00_TONG-HOP-DA-KICH-THUOC.png (2600x2350)",
+    "01_led-ngang-sanh-tv_1920x1080.png",
+    "02_standee-led-dung_1080x1920.png",
+    "03_led-mat-tien_2700x600.png",
+    "04_man-hinh-vuong_1080x1080.png",
+    "05_cot-led-sieu-doc_600x1800.png",
+    "06_facebook-link-ad_1200x628.png"
+  ]
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: INTERACTIVE $1,000+/YEAR ROI CALCULATOR -->
+    <section id="roi" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">BÀI TOÁN KINH DOANH · THUYẾT PHỤC CFO &amp; CMO</span>
+            <h2>Vì Sao Một Brand Sẵn Sàng Chi Từ $1.000/Năm Cho Template 16?</h2>
+            <p class="section-sub">
+              Kéo thanh trượt theo quy mô chiến dịch thực tế của doanh nghiệp để tính ngay số tiền &amp; giờ công tiết kiệm hàng năm so với thuê agency hoặc làm thủ công.
+            </p>
+          </div>
+        </div>
+
+        <div class="roi-grid">
+          <div class="roi-controls">
+            <h3>Thông Số Vận Hành Của Brand</h3>
+
+            <div class="slider-item">
+              <div class="slider-top">
+                <label for="slCampaigns">Số chiến dịch OOH / màn hình mỗi năm</label>
+                <strong class="mono text-gold" id="valCampaigns">36 chiến dịch</strong>
+              </div>
+              <input id="slCampaigns" type="range" min="10" max="120" step="2" value="36" />
+            </div>
+
+            <div class="slider-item">
+              <div class="slider-top">
+                <label for="slSizes">Số kích thước trung bình mỗi chiến dịch</label>
+                <strong class="mono text-gold" id="valSizes">10 cỡ</strong>
+              </div>
+              <input id="slSizes" type="range" min="4" max="24" step="1" value="10" />
+            </div>
+
+            <div class="slider-item">
+              <div class="slider-top">
+                <label for="slCost">Chi phí adapt thủ công / agency mỗi chiến dịch</label>
+                <strong class="mono text-gold" id="valCost">$350</strong>
+              </div>
+              <input id="slCost" type="range" min="100" max="800" step="25" value="350" />
+            </div>
+
+            <div class="slider-item">
+              <div class="slider-top">
+                <label for="slLicense">Chi phí bản quyền Template 16 / năm</label>
+                <strong class="mono text-emerald" id="valLicense">$1,000 / năm</strong>
+              </div>
+              <input id="slLicense" type="range" min="1000" max="5000" step="250" value="1000" />
+            </div>
+          </div>
+
+          <div class="roi-results">
+            <div class="roi-cards">
+              <div class="roi-metric">
+                <span>Chi phí thủ công / năm</span>
+                <strong id="outManualCost" class="mono">$12,600</strong>
+                <small id="outManualHours">~216 giờ công thiết kế</small>
+              </div>
+              <div class="roi-metric">
+                <span>Tổng chi phí Template 16</span>
+                <strong id="outT16Cost" class="mono">$1,180</strong>
+                <small>Gồm bản quyền + credits chạy thực tế</small>
+              </div>
+              <div class="roi-metric roi-metric-accent">
+                <span>Tiết kiệm ròng mỗi năm</span>
+                <strong id="outNetSavings" class="mono text-emerald">$11,420</strong>
+                <small id="outSavingsPct">Giảm 91% chi phí sản xuất</small>
+              </div>
+              <div class="roi-metric roi-metric-gold">
+                <span>Bội số ROI &amp; Điểm hoàn vốn</span>
+                <strong id="outRoiMult" class="mono text-gold">9.7x ROI</strong>
+                <small id="outPayback">Hoàn vốn chỉ sau 3 chiến dịch</small>
+              </div>
+            </div>
+
+            <div class="industry-reasons">
+              <div class="ind-card">
+                <strong>Trung tâm thương mại</strong>
+                <p>Hàng chục màn hình LED sảnh, thang máy, mặt tiền lệch tỷ lệ mỗi kỳ sale — xuất đồng bộ trong 3 phút không lo mất logo nhà tài trợ.</p>
+              </div>
+              <div class="ind-card">
+                <strong>Mua bán xe (Ô tô)</strong>
+                <p>Đổi mức hỗ trợ trước bạ hoặc quà tặng cuối tuần sát giờ mở showroom — cập nhật đồng loạt LED, standee &amp; Facebook Ad ngay lập tức.</p>
+              </div>
+              <div class="ind-card">
+                <strong>Bất động sản</strong>
+                <p>Chính sách 0% lãi suất &amp; pháp lý dự án bắt buộc chính xác 100% — khóa nguyên văn chữ, tránh hoàn toàn lỗi in hỏng pano/billboard tốn $1.000+.</p>
+              </div>
+              <div class="ind-card">
+                <strong>Gọi xe công nghệ</strong>
+                <p>Chạy mã ưu đãi sân bay, khung giờ cao điểm &amp; gói hội viên liên tục — tự adapt từ banner trong app đến màn hình LCD &amp; cột LED toàn quốc.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>T16 · Safe-Zone OOH Studio</strong> · Built for Vita Dream Challenge (Đề 16)
+      </div>
+      <div class="footer-links">
+        <a target="_blank" rel="noopener" href="https://dream.vita.day/brands/844fdf64-8c4a-4644-a868-35cfcb0a5540/workflows/83827d3b-e338-4386-9d34-d9c67e5c2f6e">Workflow v1</a>
+        <span>·</span>
+        <a target="_blank" rel="noopener" href="https://dream.vita.day/brands/844fdf64-8c4a-4644-a868-35cfcb0a5540/workflows/83827d3b-e338-4386-9d34-d9c67e5c2f6e?run=9e104424-ff04-4f75-ae96-116fd0f7066f">Verified Run (Vinhomes)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Resolution Inspection Lightbox -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-card">
+      <div class="lightbox-head">
+        <div>
+          <strong id="lbTitle">LED Ngang Sảnh</strong>
+          <span id="lbMeta" class="mono">1920×1080 · 16:9 · LANDSCAPE</span>
+        </div>
+        <div class="lightbox-actions">
+          <button type="button" id="lbToggleOverlay" class="btn btn-outline btn-xs">Bật/Tắt Safe-Zone</button>
+          <button type="button" id="lbDownload" class="btn btn-primary btn-xs">↓ Tải PNG Chuẩn Pixel</button>
+          <button type="button" id="lbClose" class="btn btn-ghost btn-xs">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-body">
+        <canvas id="lbCanvas"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
